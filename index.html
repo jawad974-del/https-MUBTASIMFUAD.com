@@ -1,0 +1,3494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mubtasim Fuad | HR, Admin &amp; Compliance Executive</title>
+  <meta
+    name="description"
+    content="Explore Mubtasim Fuad's professional portfolio, featuring HR management, administration, statutory compliance, recruitment, professional experience and education."
+  />
+  <meta
+    name="keywords"
+    content="Mubtasim Fuad, HR Executive Bangladesh, Admin and Compliance Executive, Human Resource Management, Statutory Compliance, Recruitment, Aman Plastic Industries, University of Dhaka EMBA"
+  />
+  <meta name="author" content="Mubtasim Fuad" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mubtasim Fuad" />
+  <meta property="og:title" content="Mubtasim Fuad | HR, Admin &amp; Compliance Executive" />
+  <meta
+    property="og:description"
+    content="Explore Mubtasim Fuad's professional portfolio, featuring HR management, administration, statutory compliance, recruitment, professional experience and education."
+  />
+  <meta property="og:image" content="images/mubtasim-fuad-profile.png" />
+
+  <!-- Typography (with clean system font fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet -->
+   <Style>
+    /* ==========================================================================
+   Mubtasim Fuad — Executive Portfolio Stylesheet
+   Pure CSS3 | Mobile-First | Accessible | Print-Friendly
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --navy: #101d35;
+  --navy-light: #1a2c4e;
+  --navy-dark: #0a1324;
+  --gold: #c8a45d;
+  --gold-dark: #b08c45;
+  --gold-soft: rgba(200, 164, 93, 0.14);
+  --white: #ffffff;
+  --surface-muted: #f5f7fa;
+  --border-subtle: #e2e8f0;
+  --text-main: #1e293b;
+  --text-muted: #526075;
+  --text-on-dark: #e2e8f0;
+  --text-on-dark-muted: #a6b4c8;
+
+  /* Typography */
+  --font-heading: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1160px;
+  --nav-height: 76px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  /* Shadows & Transitions */
+  --shadow-sm: 0 4px 14px rgba(16, 29, 53, 0.06);
+  --shadow-md: 0 12px 30px rgba(16, 29, 53, 0.1);
+  --shadow-lg: 0 20px 45px rgba(16, 29, 53, 0.18);
+  --transition: 0.28s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* ==================== RESET & BASE ==================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-height) + 12px);
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-main);
+  background-color: var(--white);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+/* Accessibility Skip Link */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  background: var(--gold);
+  color: var(--navy);
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  z-index: 2000;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+/* Container & Section Utility */
+.container {
+  width: min(92%, var(--container-max));
+  margin-inline: auto;
+}
+
+body[data-theme="navy"] {
+  --white: #0a1324;
+  --surface-muted: #101d35;
+  --text-main: #f3f6fb;
+  --text-muted: #c3ccda;
+  --border-subtle: #42516a;
+}
+
+body[data-theme="warm"] {
+  --gold: #a97925;
+  --gold-dark: #85601c;
+  --surface-muted: #fbf7ef;
+}
+
+body[data-theme="high-contrast"] {
+  --navy: #000000;
+  --gold: #f2c14e;
+  --text-main: #111111;
+  --text-muted: #333333;
+  --border-subtle: #555555;
+}
+
+body[data-layout="compact"] { --container-max: 980px; }
+body[data-layout="wide"] { --container-max: 1360px; }
+
+.portfolio-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: .8rem;
+  color: var(--gold);
+  font-size: .88rem;
+  font-weight: 600;
+}
+
+.portfolio-social:empty { display: none; }
+
+.section {
+  padding-block: 4.5rem;
+}
+
+.section-light {
+  background-color: var(--white);
+}
+
+.section-muted {
+  background-color: var(--surface-muted);
+}
+
+.section-navy {
+  background-color: var(--navy);
+  color: var(--white);
+}
+
+/* Section Headers */
+.section-header {
+  text-align: center;
+  max-width: 680px;
+  margin-inline: auto;
+  margin-bottom: 3rem;
+}
+
+.section-header-compact {
+  margin-bottom: 2rem;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  margin-bottom: 0.5rem;
+}
+
+.section-header-light .section-eyebrow {
+  color: var(--gold);
+}
+
+.section-title,
+.subsection-title {
+  font-family: var(--font-heading);
+  color: var(--navy);
+  line-height: 1.2;
+}
+
+.section-title {
+  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+}
+
+.subsection-title {
+  font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+}
+
+.section-header-light .section-title {
+  color: var(--white);
+}
+
+.title-underline {
+  width: 58px;
+  height: 3px;
+  background-color: var(--gold);
+  margin: 0.9rem auto 0;
+  border-radius: 2px;
+}
+
+/* ==================== BUTTONS ==================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 0.82rem 1.55rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: background-color var(--transition), color var(--transition),
+    border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.btn-sm {
+  padding: 0.55rem 1.1rem;
+  font-size: 0.84rem;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn-gold {
+  background-color: var(--gold);
+  color: var(--navy);
+  border-color: var(--gold);
+}
+
+.btn-gold:hover {
+  background-color: var(--gold-dark);
+  border-color: var(--gold-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(200, 164, 93, 0.28);
+}
+
+.btn-outline-light {
+  background-color: transparent;
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.btn-outline-light:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.btn-icon {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ==================== NAVIGATION BAR ==================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(16, 29, 53, 0.97);
+  border-bottom: 1px solid rgba(200, 164, 93, 0.22);
+  backdrop-filter: blur(8px);
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--nav-height);
+  position: relative;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--white);
+}
+
+.brand-monogram {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1.5px solid var(--gold);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.04em;
+}
+
+.brand-text {
+  font-weight: 700;
+  font-size: 0.96rem;
+  letter-spacing: 0.12em;
+}
+
+/* CSS-Only Mobile Menu Controls */
+.nav-toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.nav-toggle-label {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 28px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.nav-toggle-label span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background-color: var(--white);
+  border-radius: 2px;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.primary-nav {
+  position: absolute;
+  top: var(--nav-height);
+  left: -4.5%;
+  right: -4.5%;
+  background-color: var(--navy);
+  border-bottom: 1px solid rgba(200, 164, 93, 0.25);
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+.nav-list {
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem 1.5rem 1.4rem;
+  gap: 0.25rem;
+}
+
+.nav-link {
+  display: block;
+  padding: 0.65rem 0;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--text-on-dark);
+  transition: color var(--transition);
+}
+
+.nav-link:hover {
+  color: var(--gold);
+}
+
+.nav-cta-item {
+  margin-top: 0.6rem;
+}
+
+.owner-settings-item {
+  margin-top: 0.6rem;
+}
+
+.owner-settings-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 42px;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid rgba(200, 164, 93, 0.75);
+  border-radius: 8px;
+  background: rgba(200, 164, 93, 0.12);
+  color: var(--gold);
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.owner-settings-button:hover {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.owner-settings-button svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Checked State for Mobile Nav */
+.nav-toggle:checked ~ .primary-nav {
+  max-height: 540px;
+}
+
+.nav-toggle:checked + .nav-toggle-label span:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+
+.nav-toggle:checked + .nav-toggle-label span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle:checked + .nav-toggle-label span:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+}
+
+/* ==================== HERO SECTION ==================== */
+.hero-section {
+  background-color: var(--navy);
+  color: var(--white);
+  padding-block: 4rem 4.75rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background-color: var(--gold);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-content {
+  animation: fadeUp 0.75s ease both;
+}
+
+.hero-eyebrow {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: var(--gold);
+  margin-bottom: 0.65rem;
+}
+
+.hero-name {
+  font-family: var(--font-heading);
+  font-size: clamp(2.35rem, 5vw, 3.65rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.75rem;
+}
+
+.hero-title {
+  font-size: clamp(0.92rem, 1.8vw, 1.08rem);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--gold);
+  margin-bottom: 1.35rem;
+}
+
+.hero-intro {
+  color: var(--text-on-dark);
+  font-size: 1.02rem;
+  max-width: 560px;
+  margin-bottom: 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-bottom: 2.4rem;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.hero-meta-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.meta-label {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--text-on-dark-muted);
+}
+
+.meta-value {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.hero-meta-divider {
+  width: 1px;
+  height: 34px;
+  background-color: rgba(200, 164, 93, 0.35);
+}
+
+/* Hero Photo Presentation */
+.hero-visual {
+  display: flex;
+  justify-content: center;
+  animation: fadeInScale 0.85s ease 0.15s both;
+}
+
+.photo-stage {
+  position: relative;
+  width: min(100%, 340px);
+}
+
+.photo-accent-frame {
+  position: absolute;
+  inset: 18px -16px -16px 18px;
+  border: 2px solid var(--gold);
+  border-radius: var(--radius-lg);
+  z-index: 0;
+}
+
+.photo-accent-dots {
+  position: absolute;
+  top: -18px;
+  left: -18px;
+  width: 96px;
+  height: 96px;
+  background-image: radial-gradient(var(--gold) 1.5px, transparent 1.5px);
+  background-size: 12px 12px;
+  opacity: 0.45;
+  z-index: 0;
+}
+
+.photo-frame {
+  position: relative;
+  z-index: 1;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background-color: var(--navy-light);
+  border: 3px solid rgba(255, 255, 255, 0.15);
+  box-shadow: var(--shadow-lg);
+  aspect-ratio: 840 / 927;
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+  transition: transform 0.5s ease;
+}
+
+.photo-frame:hover img {
+  transform: scale(1.03);
+}
+
+.hero-badge {
+  position: absolute;
+  bottom: 18px;
+  left: -12px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--white);
+  color: var(--navy);
+  font-size: 0.84rem;
+  font-weight: 600;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  box-shadow: var(--shadow-md);
+}
+
+.badge-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--gold);
+}
+
+/* ==================== ABOUT SECTION ==================== */
+.about-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-top: 4px solid var(--gold);
+  border-radius: var(--radius-md);
+  padding: 2.2rem 1.75rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.about-lead {
+  font-size: 1.07rem;
+  line-height: 1.8;
+  color: var(--text-main);
+  max-width: 900px;
+  margin-inline: auto;
+  text-align: center;
+  margin-bottom: 2.4rem;
+}
+
+.about-pillars {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.pillar-item {
+  background-color: var(--surface-muted);
+  padding: 1.45rem;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--navy);
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.pillar-item:hover {
+  transform: translateY(-4px);
+  border-left-color: var(--gold);
+  box-shadow: var(--shadow-sm);
+}
+
+.pillar-number {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--gold-dark);
+  margin-bottom: 0.35rem;
+}
+
+.pillar-item h3 {
+  font-size: 1.02rem;
+  color: var(--navy);
+  margin-bottom: 0.4rem;
+}
+
+.pillar-item p {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+/* ==================== EXPERIENCE TIMELINE ==================== */
+.timeline {
+  position: relative;
+  max-width: 920px;
+  margin-inline: auto;
+  padding-left: 1.8rem;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  left: 6px;
+  width: 2px;
+  background-color: var(--gold);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 2.2rem;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-marker {
+  position: absolute;
+  left: -1.8rem;
+  top: 1.65rem;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: var(--navy);
+  border: 3px solid var(--gold);
+}
+
+.timeline-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.timeline-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.timeline-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 1.2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.role-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  background-color: var(--gold-soft);
+  color: var(--navy);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: 0.45rem;
+}
+
+.timeline-role {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  color: var(--navy);
+  margin-bottom: 0.2rem;
+}
+
+.timeline-org {
+  font-weight: 600;
+  color: var(--text-muted);
+  font-size: 0.96rem;
+}
+
+.timeline-date {
+  align-self: flex-start;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--navy);
+  background-color: var(--surface-muted);
+  border: 1px solid var(--border-subtle);
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+}
+
+.company-note {
+  background-color: var(--surface-muted);
+  border-left: 3px solid var(--gold);
+  padding: 0.9rem 1.1rem;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: 0.92rem;
+  color: var(--text-main);
+  margin-bottom: 1.25rem;
+}
+
+.responsibilities-heading {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--navy);
+  margin-bottom: 0.75rem;
+}
+
+.responsibility-list {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.responsibility-list li {
+  position: relative;
+  padding-left: 1.25rem;
+  font-size: 0.95rem;
+  color: var(--text-main);
+}
+
+.responsibility-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--gold);
+}
+
+/* ==================== EDUCATION ==================== */
+.education-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.35rem;
+}
+
+.edu-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.6rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.edu-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--gold);
+}
+
+.edu-card-featured {
+  background-color: var(--navy);
+  color: var(--white);
+  border-color: var(--gold);
+  border-width: 1.5px;
+}
+
+.edu-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+}
+
+.edu-status {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  background-color: var(--surface-muted);
+  color: var(--navy);
+}
+
+.edu-status-ongoing {
+  background-color: var(--gold);
+  color: var(--navy);
+}
+
+.edu-level {
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.edu-degree {
+  font-family: var(--font-heading);
+  font-size: 1.22rem;
+  color: var(--navy);
+  margin-bottom: 0.35rem;
+}
+
+.edu-card-featured .edu-degree {
+  color: var(--white);
+}
+
+.edu-institution {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: 1.25rem;
+  flex-grow: 1;
+}
+
+.edu-card-featured .edu-institution {
+  color: var(--text-on-dark);
+}
+
+.edu-footer {
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.edu-card-featured .edu-footer {
+  border-top-color: rgba(255, 255, 255, 0.16);
+}
+
+.edu-result {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.edu-card-featured .edu-result {
+  color: var(--gold);
+}
+
+/* ==================== SKILLS & COMPUTER SKILLS ==================== */
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.1rem;
+}
+
+.skill-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.skill-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold);
+  box-shadow: var(--shadow-md);
+}
+
+.skill-icon {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-sm);
+  background-color: var(--navy);
+  color: var(--gold);
+  display: grid;
+  place-items: center;
+}
+
+.skill-icon svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.skill-body {
+  flex-grow: 1;
+}
+
+.skill-body h3 {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 0.5rem;
+}
+
+/* Clean non-percentage executive competency bar */
+.skill-indicator {
+  display: block;
+  height: 4px;
+  width: 44px;
+  background-color: var(--gold);
+  border-radius: 2px;
+  transition: width 0.35s ease;
+}
+
+.skill-card:hover .skill-indicator {
+  width: 100%;
+}
+
+.subsection-block {
+  margin-top: 3.75rem;
+  padding-top: 3rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.computer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.computer-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.4rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.computer-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.office-badge {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-sm);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--white);
+}
+
+.office-word {
+  background-color: #1e4e8c;
+}
+
+.office-excel {
+  background-color: #1f6b45;
+}
+
+.office-ppt {
+  background-color: #b4472a;
+}
+
+.computer-card h4 {
+  font-size: 1rem;
+  color: var(--navy);
+  margin-bottom: 0.25rem;
+}
+
+.computer-card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* ==================== LANGUAGES ==================== */
+.language-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  max-width: 880px;
+  margin-inline: auto;
+}
+
+.language-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.8rem 1.5rem;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+}
+
+.language-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+  box-shadow: var(--shadow-md);
+}
+
+.language-code {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background-color: var(--navy);
+  color: var(--gold);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1rem;
+  display: grid;
+  place-items: center;
+}
+
+.language-card h3 {
+  font-size: 1.15rem;
+  color: var(--navy);
+  margin-bottom: 0.65rem;
+}
+
+.proficiency-pill {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  background-color: var(--surface-muted);
+  color: var(--navy);
+  border: 1px solid var(--border-subtle);
+}
+
+.proficiency-native {
+  background-color: var(--gold-soft);
+  border-color: var(--gold);
+}
+
+/* ==================== REFERENCES ==================== */
+.references-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  max-width: 960px;
+  margin-inline: auto;
+}
+
+.reference-card {
+  background-color: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--navy);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), border-top-color var(--transition), box-shadow var(--transition);
+}
+
+.reference-card:hover {
+  transform: translateY(-4px);
+  border-top-color: var(--gold);
+  box-shadow: var(--shadow-md);
+}
+
+.reference-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 1.15rem;
+  margin-bottom: 1.15rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.reference-avatar {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: var(--navy);
+  color: var(--gold);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.reference-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.18rem;
+  color: var(--navy);
+}
+
+.reference-role {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+}
+
+.reference-org {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.reference-contact {
+  display: grid;
+  gap: 0.55rem;
+  font-size: 0.93rem;
+}
+
+.ref-label {
+  font-weight: 600;
+  color: var(--navy);
+  margin-right: 0.35rem;
+}
+
+.reference-contact a {
+  color: var(--text-muted);
+  transition: color var(--transition);
+  word-break: break-word;
+}
+
+.reference-contact a:hover {
+  color: var(--gold-dark);
+}
+
+/* ==================== CONTACT SECTION ==================== */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.25rem;
+  align-items: start;
+}
+
+.contact-info h3 {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.contact-lead {
+  color: var(--text-on-dark-muted);
+  margin-bottom: 1.8rem;
+  max-width: 480px;
+}
+
+.contact-list {
+  display: grid;
+  gap: 1.35rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.contact-icon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  background-color: rgba(200, 164, 93, 0.14);
+  border: 1px solid rgba(200, 164, 93, 0.35);
+  color: var(--gold);
+  display: grid;
+  place-items: center;
+}
+
+.contact-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.contact-label {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--gold);
+  margin-bottom: 0.2rem;
+}
+
+.phone-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.contact-link,
+.contact-text {
+  color: var(--white);
+  font-size: 0.98rem;
+  transition: color var(--transition);
+}
+
+.contact-link:hover {
+  color: var(--gold);
+}
+
+/* Contact Form Card */
+.contact-form-card {
+  background-color: var(--white);
+  color: var(--text-main);
+  border-radius: var(--radius-md);
+  padding: 1.85rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.contact-form-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  color: var(--navy);
+  margin-bottom: 1.25rem;
+}
+
+.contact-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.form-group input,
+.form-group textarea {
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+  color: var(--text-main);
+  background-color: var(--surface-muted);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.72rem 0.9rem;
+  transition: border-color var(--transition), background-color var(--transition);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+  background-color: var(--white);
+}
+
+.form-note {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* ==================== FOOTER ==================== */
+.site-footer {
+  background-color: var(--navy-dark);
+  color: var(--text-on-dark);
+  padding-block: 4rem 1.5rem;
+  border-top: 1px solid rgba(200, 164, 93, 0.25);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.25rem;
+  align-items: start;
+}
+
+.footer-column {
+  min-width: 0;
+}
+
+.footer-column-title {
+  color: var(--white);
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  margin-bottom: 0.85rem;
+}
+
+.footer-name {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--white);
+  letter-spacing: 0.04em;
+}
+
+.footer-role {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.08em;
+  margin: 0.35rem 0 0.8rem;
+}
+
+.footer-intro,
+.footer-subtitle {
+  color: var(--text-on-dark-muted);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem 1rem;
+}
+
+.footer-links a,
+.footer-contact a {
+  color: var(--text-on-dark-muted);
+  font-size: 0.9rem;
+  transition: color var(--transition);
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: var(--gold);
+}
+
+.footer-contact {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+.footer-email {
+  font-size: 0.9rem;
+  color: var(--text-on-dark-muted);
+  transition: color var(--transition);
+}
+
+.footer-email:hover {
+  color: var(--gold);
+}
+
+.footer-voice {
+  max-width: 26rem;
+}
+
+.voice-intro-player {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.8rem;
+  align-items: center;
+  margin-top: 0.9rem;
+  padding: 0.8rem;
+  border: 1px solid rgba(200, 164, 93, 0.28);
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.voice-intro-play {
+  width: 2.75rem;
+  height: 2.75rem;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  color: var(--navy-dark);
+  background: var(--gold);
+  cursor: pointer;
+}
+
+.voice-intro-play:disabled {
+  cursor: wait;
+  opacity: 0.55;
+}
+
+.voice-intro-play svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: currentColor;
+}
+
+.voice-intro-main {
+  min-width: 0;
+}
+
+.voice-intro-wave {
+  width: 100%;
+  height: 2.5rem;
+  display: block;
+  margin-bottom: 0.25rem;
+  overflow: visible;
+  stroke: rgba(255, 255, 255, 0.28);
+  stroke-width: 2;
+  stroke-linecap: round;
+  clip-path: inset(0);
+}
+
+.voice-intro-wave-progress {
+  stroke: var(--gold);
+  clip-path: url(#voice-intro-wave-progress-clip);
+}
+
+.voice-intro-seek,
+.voice-intro-volume {
+  accent-color: var(--gold);
+}
+
+.voice-intro-seek {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.voice-intro-wave-wrap {
+  position: relative;
+}
+
+.voice-intro-times {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-on-dark-muted);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.voice-intro-volume-row {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.45rem;
+  color: var(--text-on-dark-muted);
+  font-size: 0.72rem;
+}
+
+.voice-intro-volume {
+  width: 5.5rem;
+  height: 0.35rem;
+}
+
+.voice-intro-status {
+  min-height: 1.2em;
+  margin-top: 0.45rem;
+  color: var(--text-on-dark-muted);
+  font-size: 0.78rem;
+}
+
+.footer-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  align-items: flex-start;
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.copyright {
+  font-size: 0.84rem;
+  color: var(--text-on-dark-muted);
+}
+
+.back-to-top {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--gold);
+  transition: transform var(--transition);
+}
+
+.back-to-top svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.back-to-top:hover {
+  transform: translateY(-2px);
+}
+
+
+/* ==================== ANIMATIONS ==================== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ==================== RESPONSIVE BREAKPOINTS ==================== */
+@media (min-width: 640px) {
+  .about-pillars {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .education-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .computer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .language-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .references-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .timeline-header {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 900px) {
+  .section {
+    padding-block: 5.5rem;
+  }
+
+  .hero-section {
+    padding-block: 5.25rem 6rem;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1.2fr 0.85fr;
+    gap: 3.5rem;
+  }
+
+  .about-card {
+    padding: 3rem;
+  }
+
+  .education-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr 1.05fr;
+    gap: 3.25rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 0.8fr 1fr;
+    gap: 2rem;
+  }
+
+  .footer-meta {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+}
+
+/* Desktop Navigation */
+@media (min-width: 1060px) {
+  .nav-toggle-label {
+    display: none;
+  }
+
+  .primary-nav {
+    position: static;
+    max-height: none;
+    overflow: visible;
+    background: transparent;
+    border-bottom: none;
+  }
+
+  .nav-list {
+    flex-direction: row;
+    align-items: center;
+    padding: 0;
+    gap: 1.35rem;
+  }
+
+  .nav-link {
+    padding: 0.35rem 0;
+    font-size: 0.88rem;
+    position: relative;
+  }
+
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--gold);
+    transition: width var(--transition);
+  }
+
+  .nav-link:hover::after {
+    width: 100%;
+  }
+
+  .nav-cta-item {
+    margin-top: 0;
+    margin-left: 0.4rem;
+  }
+
+  .owner-settings-item {
+    margin-top: 0;
+  }
+}
+
+/* ==================== OWNER MANAGEMENT ==================== */
+.owner-view {
+  width: min(92%, 720px);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 3rem 0;
+  display: none;
+}
+
+.owner-mode .skip-link,
+.owner-mode .site-header,
+.owner-mode #main-content,
+.owner-mode .site-footer {
+  display: none !important;
+}
+
+.owner-mode .owner-view {
+  display: block;
+}
+
+.owner-mode {
+  background: #f5f6f8;
+}
+
+.owner-card {
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 18px 48px rgba(16, 29, 53, .12);
+}
+
+.owner-card h1 {
+  margin: 0 0 .4rem;
+  font-family: Georgia, serif;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+}
+
+.owner-card h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.owner-card p {
+  color: #526075;
+  line-height: 1.6;
+}
+
+.owner-card label {
+  display: block;
+  margin: 1rem 0 .35rem;
+  font-size: .88rem;
+  font-weight: 700;
+}
+
+.owner-card input:not([type=file]) {
+  width: 100%;
+  min-height: 46px;
+  padding: .7rem .8rem;
+  border: 1px solid #cbd3df;
+  border-radius: 9px;
+  font: inherit;
+}
+
+.owner-card input[type=file] {
+  display: block;
+  width: 100%;
+  margin-top: .55rem;
+  padding: .7rem;
+  border: 1px dashed #cbd3df;
+  border-radius: 9px;
+}
+
+.owner-card button {
+  min-height: 44px;
+  padding: .65rem 1rem;
+  border: 1px solid #101d35;
+  border-radius: 9px;
+  background: #101d35;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.owner-card button:hover:not(:disabled) {
+  background: #1a2c4e;
+}
+
+.owner-card button:disabled {
+  opacity: .55;
+  cursor: wait;
+}
+
+.owner-card button.secondary {
+  border-color: #c8a45d;
+  background: #fff;
+  color: #101d35;
+}
+
+.owner-card button.danger {
+  border-color: #ad3434;
+  background: #fff;
+  color: #ad3434;
+}
+
+.owner-form-actions,
+.owner-record-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  margin-top: 1rem;
+}
+
+.owner-message {
+  min-height: 1.5em;
+  margin: .8rem 0 0;
+  color: #526075;
+  font-size: .9rem;
+}
+
+.owner-message[data-kind=error] { color: #ad3434; }
+.owner-message[data-kind=success] { color: #236447; }
+
+.owner-dashboard-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.owner-dashboard-header p { margin: .35rem 0 0; }
+.owner-upload-box { margin-top: 1.6rem; padding-top: 1.3rem; border-top: 1px solid #e2e8f0; }
+.owner-upload-note,
+.owner-record-meta { font-size: .82rem; }
+.owner-card audio { display: block; width: 100%; margin-top: .8rem; }
+.owner-records { display: grid; gap: .8rem; margin-top: 1.5rem; }
+
+.owner-record {
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.owner-record-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: .7rem;
+}
+
+.owner-record-name {
+  overflow-wrap: anywhere;
+  font-weight: 700;
+}
+
+.owner-record-state {
+  flex: 0 0 auto;
+  padding: .2rem .55rem;
+  border-radius: 999px;
+  background: #f5f6f8;
+  color: #526075;
+  font-size: .74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.owner-record-state.published {
+  background: #f7f0e2;
+  color: #80652e;
+}
+
+[hidden] { display: none !important; }
+
+@media (max-width: 480px) {
+  .owner-view { padding: 1.5rem 0; }
+  .owner-dashboard-header { flex-direction: column; }
+  .owner-form-actions button,
+  .owner-record-actions button { flex: 1 1 100%; }
+}
+
+/* ==================== PRINT STYLESHEET ==================== */
+@media print {
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  body {
+    color: #000000;
+    background: #ffffff;
+    font-size: 11pt;
+  }
+
+  .site-header,
+  .hero-actions,
+  .contact-form-card,
+  .back-to-top,
+  .photo-accent-frame,
+  .photo-accent-dots,
+  .hero-badge,
+  .skip-link {
+    display: none !important;
+  }
+
+  .section,
+  .hero-section {
+    padding-block: 1.25rem !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .hero-section::after {
+    display: none;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1.4fr 0.6fr;
+    gap: 1.5rem;
+  }
+
+  .hero-name,
+  .hero-title,
+  .hero-intro,
+  .meta-value,
+  .section-title,
+  .edu-card-featured,
+  .edu-card-featured .edu-degree,
+  .edu-card-featured .edu-institution,
+  .edu-card-featured .edu-result,
+  .contact-link,
+  .contact-text,
+  .footer-name {
+    color: #000000 !important;
+  }
+
+  .edu-card-featured,
+  .site-footer {
+    background: #ffffff !important;
+    border: 1px solid #cccccc !important;
+  }
+
+  .timeline-card,
+  .edu-card,
+  .reference-card,
+  .skill-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
+   </Style>
+</head>
+<body id="top">
+  <!-- Accessibility Skip Link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================== NAVIGATION BAR ==================== -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Mubtasim Fuad Home">
+        <span class="brand-monogram" aria-hidden="true">MF</span>
+        <span class="brand-text">MUBTASIM FUAD</span>
+      </a>
+
+      <!-- CSS-Only Mobile Menu Toggle -->
+      <input
+        type="checkbox"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+      />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#languages" class="nav-link">Languages</a></li>
+          <li><a href="#references" class="nav-link">References</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li id="owner-settings-item" class="owner-settings-item" hidden>
+            <a href="/owner" class="owner-settings-button" aria-label="Open owner settings">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-1.42 1.42-.06-.06a1.7 1.7 0 0 0-1.88-.34 1.7 1.7 0 0 0-1.03 1.56V20h-2v-.48A1.7 1.7 0 0 0 12.35 18a1.7 1.7 0 0 0-1.88.34l-.06.06-1.42-1.42.06-.06A1.7 1.7 0 0 0 9.39 15a1.7 1.7 0 0 0-1.56-1.03H7.35v-2h.48A1.7 1.7 0 0 0 9.39 10.9a1.7 1.7 0 0 0-.34-1.88l-.06-.06L10.41 7.54l.06.06a1.7 1.7 0 0 0 1.88.34A1.7 1.7 0 0 0 13.38 6.38V5.9h2v.48a1.7 1.7 0 0 0 1.03 1.56 1.7 1.7 0 0 0 1.88-.34l.06-.06 1.42 1.42-.06.06a1.7 1.7 0 0 0-.34 1.88 1.7 1.7 0 0 0 1.56 1.03h.48v2h-.48A1.7 1.7 0 0 0 19.4 15z"></path>
+              </svg>
+              <span>Settings</span>
+            </a>
+          </li>
+          <li class="nav-cta-item">
+            <a
+              href="assets/Mubtasim-Fuad-CV.pdf"
+              class="btn btn-gold btn-sm"
+              download="Mubtasim-Fuad-CV.pdf"
+            >
+              Download CV
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow">HELLO, I'M</p>
+          <h1 class="hero-name">MUBTASIM FUAD</h1>
+          <p class="hero-title">HR, ADMIN &amp; COMPLIANCE EXECUTIVE</p>
+          <p class="hero-intro">
+            Dedicated Human Resources, General Administration, and Statutory Compliance
+            professional in Bangladesh focused on structured people operations, regulatory
+            accuracy, and sustainable organizational growth.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="assets/Mubtasim-Fuad-CV.pdf"
+              class="btn btn-gold"
+              download="Mubtasim-Fuad-CV.pdf"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
+              </svg>
+              Download CV
+            </a>
+            <a href="#contact" class="btn btn-outline-light">
+              Contact Me
+            </a>
+          </div>
+
+          <div class="hero-meta" aria-label="Quick Highlights">
+            <div class="hero-meta-item">
+              <span class="meta-label">Experience</span>
+              <span class="meta-value">2+ Years in HR &amp; Compliance</span>
+            </div>
+            <div class="hero-meta-divider" aria-hidden="true"></div>
+            <div class="hero-meta-item">
+              <span class="meta-label">Current Study</span>
+              <span class="meta-value">EMBA, University of Dhaka</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="photo-stage">
+            <div class="photo-accent-frame" aria-hidden="true"></div>
+            <div class="photo-accent-dots" aria-hidden="true"></div>
+            <figure class="photo-frame">
+              <img
+                src="images/mubtasim-fuad-profile.png"
+                alt="Portrait photograph of Mubtasim Fuad, HR, Admin and Compliance Executive"
+                width="420"
+                height="480"
+                loading="eager"
+              />
+            </figure>
+            <div class="hero-badge" aria-label="Location">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <span>Dhaka, Bangladesh</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME ==================== -->
+    <section id="about" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Executive Profile</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="about-card">
+          <div class="about-text">
+            <p class="about-lead">
+              HR professional with 2+ years of hands-on experience in human resource management,
+              general administration and statutory compliance at one of Bangladesh's leading
+              plastic toy manufacturers. Skilled in recruitment, attendance and leave management,
+              employee records and license documentation. Currently pursuing an EMBA at the
+              University of Dhaka and looking to contribute to organizational growth through
+              sound HR practices.
+            </p>
+          </div>
+
+          <div class="about-pillars">
+            <article class="pillar-item">
+              <span class="pillar-number" aria-hidden="true">01</span>
+              <h3>Human Resource Operations</h3>
+              <p>End-to-end recruitment, employee file administration, attendance tracking, and performance appraisal support.</p>
+            </article>
+            <article class="pillar-item">
+              <span class="pillar-number" aria-hidden="true">02</span>
+              <h3>Statutory Compliance</h3>
+              <p>Maintaining Trade, Factory, Environment, Fire, IRC, and ERC license records and renewal documentation.</p>
+            </article>
+            <article class="pillar-item">
+              <span class="pillar-number" aria-hidden="true">03</span>
+              <h3>Workplace Administration</h3>
+              <p>Overseeing daily administrative coordination, workplace safety, employee relations, and management reporting.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROFESSIONAL EXPERIENCE ==================== -->
+    <section id="experience" class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Career Journey</span>
+          <h2 class="section-title">Professional Experience</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="timeline">
+          <!-- Position 1 -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="role-badge">Current Role</span>
+                  <h3 class="timeline-role">Executive – HR, Admin &amp; Compliance</h3>
+                  <p class="timeline-org">Aman Plastic Industries, Chawkbazar, Dhaka-1211</p>
+                </div>
+                <span class="timeline-date">January 2024 – Present</span>
+              </div>
+
+              <div class="company-note">
+                <strong>About the Organization:</strong> Aman Plastic Industries is a plastic toy
+                manufacturer producing 150+ toy items for domestic and export markets, with five
+                sister concerns in the group.
+              </div>
+
+              <h4 class="responsibilities-heading">Key Responsibilities</h4>
+              <ul class="responsibility-list">
+                <li>Manage day-to-day administration, attendance, leave, workplace safety, recruitment, and legal and corporate affairs.</li>
+                <li>Prepare monthly attendance reports.</li>
+                <li>Maintain monthly resignation and new recruitment lists.</li>
+                <li>Participate in end-to-end recruitment and selection.</li>
+                <li>Maintain employee personal files and records.</li>
+                <li>Manage wages, overtime and allowances records.</li>
+                <li>Support licensing and renewal documentation.</li>
+                <li>Maintain Trade, Factory, Environment, Fire, IRC and ERC license records.</li>
+                <li>Assist in performance appraisal processes.</li>
+                <li>Maintain communication between management and employees.</li>
+                <li>Help improve HR policies and administrative processes.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Position 2 -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-role">Radio Jockey (RJ)</h3>
+                  <p class="timeline-org">Radio Mukti FM 99.2, Bogura</p>
+                </div>
+                <span class="timeline-date">February 2017 – July 2017</span>
+              </div>
+
+              <h4 class="responsibilities-heading">Key Responsibilities</h4>
+              <ul class="responsibility-list">
+                <li>Hosted live programs on Bogura district's first community radio station.</li>
+                <li>Participated in social awareness programs.</li>
+                <li>Developed communication and public speaking skills.</li>
+                <li>Developed script-writing skills.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION ==================== -->
+    <section id="education" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="education-grid">
+          <!-- Highlighted Ongoing EMBA -->
+          <article class="edu-card edu-card-featured">
+            <div class="edu-top">
+              <span class="edu-status edu-status-ongoing">Ongoing</span>
+              <span class="edu-level">Postgraduate</span>
+            </div>
+            <h3 class="edu-degree">EMBA – Marketing</h3>
+            <p class="edu-institution">University of Dhaka</p>
+            <div class="edu-footer">
+              <span class="edu-result">Status: Ongoing</span>
+            </div>
+          </article>
+
+          <!-- BBA -->
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="edu-status">Undergraduate</span>
+            </div>
+            <h3 class="edu-degree">BBA – Human Resource Management</h3>
+            <p class="edu-institution">Daffodil International University</p>
+            <div class="edu-footer">
+              <span class="edu-result">CGPA: 2.90 / 4.00</span>
+            </div>
+          </article>
+
+          <!-- HSC -->
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="edu-status">2019</span>
+            </div>
+            <h3 class="edu-degree">HSC – Science</h3>
+            <p class="edu-institution">Govt. Shah Sultan College</p>
+            <div class="edu-footer">
+              <span class="edu-result">GPA: 4.67 / 5.00</span>
+            </div>
+          </article>
+
+          <!-- SSC -->
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="edu-status">2017</span>
+            </div>
+            <h3 class="edu-degree">SSC – Science</h3>
+            <p class="edu-institution">Pre Cadet High School, Bogura</p>
+            <div class="edu-footer">
+              <span class="edu-result">GPA: 4.55 / 5.00</span>
+            </div>
+          </article>
+
+          <!-- JSC -->
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="edu-status">2014</span>
+            </div>
+            <h3 class="edu-degree">JSC</h3>
+            <p class="edu-institution">Pre Cadet High School, Bogura</p>
+            <div class="edu-footer">
+              <span class="edu-result">GPA: 5.00 / 5.00</span>
+            </div>
+          </article>
+
+          <!-- PSC -->
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="edu-status">2012</span>
+            </div>
+            <h3 class="edu-degree">PSC</h3>
+            <p class="edu-institution">Pre Cadet High School, Bogura</p>
+            <div class="edu-footer">
+              <span class="edu-result">GPA: 4.83 / 5.00</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROFESSIONAL & COMPUTER SKILLS ==================== -->
+    <section id="skills" class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Core Competencies</span>
+          <h2 class="section-title">Professional Skills</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zm11 10v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <div class="skill-body">
+              <h3>Recruitment &amp; Selection</h3>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            </div>
+            <div class="skill-body">
+              <h3>Employee Relations &amp; Communication</h3>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 2v4m8-4v4M3 10h18M5 4h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2z"/></svg>
+            </div>
+            <div class="skill-body">
+              <h3>Attendance, Leave &amp; Wage Records</h3>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+            </div>
+            <div class="skill-body">
+              <h3>Performance Appraisal Support</h3>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="skill-body">
+              <h3>Statutory Licensing &amp; Compliance</h3>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+            </div>
+            <div class="skill-body">
+              <h3>Employee File Management</h3>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+            </div>
+            <div class="skill-body">
+              <h3>HR Reporting to Management</h3>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div class="skill-body">
+              <h3>Leading and Organizing Teams</h3>
+              <span class="skill-indicator" aria-hidden="true"></span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Computer Skills Subsection -->
+        <div class="subsection-block">
+          <div class="section-header section-header-compact">
+            <span class="section-eyebrow">Office Productivity</span>
+            <h3 class="subsection-title">Computer Skills</h3>
+            <div class="title-underline" aria-hidden="true"></div>
+          </div>
+
+          <div class="computer-grid">
+            <article class="computer-card">
+              <div class="office-badge office-word" aria-hidden="true">W</div>
+              <div>
+                <h4>Microsoft Word</h4>
+                <p>Official correspondence, HR policies, documentation, and employee files.</p>
+              </div>
+            </article>
+
+            <article class="computer-card">
+              <div class="office-badge office-excel" aria-hidden="true">X</div>
+              <div>
+                <h4>Microsoft Excel</h4>
+                <p>Attendance logs, leave tracking, wage &amp; overtime records, and monthly HR reports.</p>
+              </div>
+            </article>
+
+            <article class="computer-card">
+              <div class="office-badge office-ppt" aria-hidden="true">P</div>
+              <div>
+                <h4>Microsoft PowerPoint</h4>
+                <p>Management presentations, orientation briefings, and structured reporting decks.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== LANGUAGE SKILLS ==================== -->
+    <section id="languages" class="section section-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Communication</span>
+          <h2 class="section-title">Language Skills</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="language-grid">
+          <article class="language-card">
+            <div class="language-code" aria-hidden="true">BN</div>
+            <h3>Bengali</h3>
+            <span class="proficiency-pill proficiency-native">Native</span>
+          </article>
+
+          <article class="language-card">
+            <div class="language-code" aria-hidden="true">EN</div>
+            <h3>English</h3>
+            <span class="proficiency-pill">Proficient</span>
+          </article>
+
+          <article class="language-card">
+            <div class="language-code" aria-hidden="true">HI</div>
+            <h3>Hindi</h3>
+            <span class="proficiency-pill">Proficient</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== REFERENCES ==================== -->
+    <section id="references" class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Professional Endorsements</span>
+          <h2 class="section-title">References</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="references-grid">
+          <article class="reference-card">
+            <div class="reference-header">
+              <div class="reference-avatar" aria-hidden="true">MM</div>
+              <div>
+                <h3>Dr. Md. Mamun Mia</h3>
+                <p class="reference-role">Assistant Professor</p>
+                <p class="reference-org">Daffodil International University</p>
+              </div>
+            </div>
+            <ul class="reference-contact">
+              <li>
+                <span class="ref-label">Email:</span>
+                <a href="mailto:mdmamun.ba@diu.edu.bd">mdmamun.ba@diu.edu.bd</a>
+              </li>
+              <li>
+                <span class="ref-label">Phone:</span>
+                <a href="tel:+8801711851121">+88 01711-851121</a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="reference-card">
+            <div class="reference-header">
+              <div class="reference-avatar" aria-hidden="true">MA</div>
+              <div>
+                <h3>Mostofa Monoar Asif</h3>
+                <p class="reference-role">Head of Accounts &amp; Finance</p>
+                <p class="reference-org">Aman Plastic Industries</p>
+              </div>
+            </div>
+            <ul class="reference-contact">
+              <li>
+                <span class="ref-label">Email:</span>
+                <a href="mailto:monoarasif@amanplastic.com">monoarasif@amanplastic.com</a>
+              </li>
+              <li>
+                <span class="ref-label">Phone:</span>
+                <a href="tel:+8801756729946">+88 01756-729946</a>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section section-navy">
+      <div class="container">
+        <div class="section-header section-header-light">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 class="section-title">Contact Me</h2>
+          <div class="title-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Direct Contact Information</h3>
+            <p class="contact-lead">
+              Available for HR, Administration, and Statutory Compliance roles, corporate
+              opportunities, and professional inquiries.
+            </p>
+
+            <ul class="contact-list">
+              <li class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V6a2 2 0 012-2zm16 2l-8 5-8-5"/></svg>
+                </div>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:fh0062910@gmail.com" class="contact-link">fh0062910@gmail.com</a>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                </div>
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <div class="phone-stack">
+                    <a href="tel:+8801956963676" class="contact-link">+88 01956-963676</a>
+                    <a href="tel:+8801821616290" class="contact-link">+88 01821-616290</a>
+                  </div>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <span class="contact-label">Address</span>
+                  <p class="contact-text">
+                    Molla Bari 02, South Shanarpar, Siddhirgonj, Narayanganj, Bangladesh.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-form-card">
+            <h3>Send a Message</h3>
+            <form
+              class="contact-form"
+              action="mailto:fh0062910@gmail.com"
+              method="post"
+              enctype="text/plain"
+            >
+              <div class="form-group">
+                <label for="sender-name">Full Name</label>
+                <input
+                  type="text"
+                  id="sender-name"
+                  name="name"
+                  placeholder="Your full name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="sender-email">Email Address</label>
+                <input
+                  type="email"
+                  id="sender-email"
+                  name="email"
+                  placeholder="you@company.com"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="sender-subject">Subject</label>
+                <input
+                  type="text"
+                  id="sender-subject"
+                  name="subject"
+                  placeholder="Role inquiry or message subject"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="sender-message">Message</label>
+                <textarea
+                  id="sender-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-gold btn-full">
+                Compose Email Message
+              </button>
+              <p class="form-note">
+                Note: This is a static HTML form that opens your default email client. For direct
+                server-side submissions without an email app, connect a form backend such as
+                Netlify Forms or Formspree.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section class="footer-column footer-brand" aria-label="About Mubtasim Fuad">
+          <p class="footer-name">MUBTASIM FUAD</p>
+          <p class="footer-role">HR, ADMIN &amp; COMPLIANCE EXECUTIVE</p>
+          <p class="footer-intro">
+            Dedicated HR, administration, and compliance professional focused on thoughtful
+            people operations, regulatory accuracy, and sustainable organizational growth.
+          </p>
+        </section>
+
+        <nav class="footer-column footer-navigation" aria-label="Footer quick links">
+          <h2 class="footer-column-title">Quick Links</h2>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <section class="footer-column footer-voice" aria-label="Personal voice introduction">
+          <h2 class="footer-column-title">Voice Introduction</h2>
+          <div class="voice-intro-player">
+            <button class="voice-intro-play" id="voice-intro-play" type="button" aria-label="Play introduction" disabled>
+              <svg id="voice-intro-play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+            </button>
+            <div class="voice-intro-main">
+              <div class="voice-intro-wave-wrap">
+                <svg class="voice-intro-wave" viewBox="0 0 260 40" preserveAspectRatio="none" aria-hidden="true">
+                  <g id="voice-intro-wave-base"></g>
+                  <clipPath id="voice-intro-wave-progress-clip">
+                    <rect id="voice-intro-wave-clip" x="0" y="0" width="0" height="40"></rect>
+                  </clipPath>
+                  <g id="voice-intro-wave-progress" class="voice-intro-wave-progress"></g>
+                </svg>
+                <input class="voice-intro-seek" id="voice-intro-seek" type="range" min="0" max="100" value="0" aria-label="Seek introduction" disabled>
+              </div>
+              <div class="voice-intro-times">
+                <span id="voice-intro-current">0:00</span>
+                <span id="voice-intro-duration">0:00</span>
+              </div>
+            </div>
+            <div class="voice-intro-volume-row">
+              <label for="voice-intro-volume">Volume</label>
+              <input class="voice-intro-volume" id="voice-intro-volume" type="range" min="0" max="1" step="0.05" value="0.8">
+            </div>
+            <audio id="voice-intro-audio" preload="metadata" src="/mubtasim-voice-introduction.mp3"></audio>
+          </div>
+          <p class="voice-intro-status" id="voice-intro-status" role="status" aria-live="polite"></p>
+        </section>
+
+      </div>
+
+      <div class="footer-meta">
+        <div>
+          <p class="copyright">&copy; 2026 Mubtasim Fuad. All rights reserved.</p>
+          <div class="footer-contact">
+            <a href="mailto:fh0062910@gmail.com">fh0062910@gmail.com</a>
+            <a href="tel:+8801956963676">+88 01956-963676</a>
+          </div>
+        </div>
+        <a href="#top" class="back-to-top" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m0 0l-6 6m6-6l6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <script>if (window.location.hash === '#owner') window.location.replace('/owner');</script>
+  <script>
+    (() => {
+      "use strict";
+
+      const setText = (selector, value) => {
+        if (typeof value !== "string") return;
+        document.querySelectorAll(selector).forEach((element) => { element.textContent = value; });
+      };
+      const element = (tag, className, value) => {
+        const node = document.createElement(tag);
+        if (className) node.className = className;
+        if (typeof value === "string") node.textContent = value;
+        return node;
+      };
+      const renderExperience = (records, managed) => {
+        if (!Array.isArray(records) || (!records.length && !managed)) return;
+        const timeline = document.querySelector("#experience .timeline");
+        if (!timeline) return;
+        const fragment = document.createDocumentFragment();
+        records.forEach((record) => {
+          if (!record || typeof record !== "object") return;
+          const item = element("article", "timeline-item");
+          item.append(element("div", "timeline-marker"));
+          const card = element("div", "timeline-card");
+          const header = element("div", "timeline-header");
+          const identity = element("div");
+          if (record.current) identity.append(element("span", "role-badge", "Current Role"));
+          identity.append(element("h3", "timeline-role", String(record.role || "")));
+          identity.append(element("p", "timeline-org", [record.company, record.location].filter(Boolean).join(", ")));
+          header.append(identity, element("span", "timeline-date", String(record.dates || "")));
+          card.append(header);
+          if (record.description) card.append(element("p", "company-note", String(record.description)));
+          if (Array.isArray(record.responsibilities) && record.responsibilities.length) {
+            card.append(element("h4", "responsibilities-heading", "Key Responsibilities"));
+            const list = element("ul", "responsibility-list");
+            record.responsibilities.forEach((line) => list.append(element("li", "", String(line))));
+            card.append(list);
+          }
+          item.append(card);
+          fragment.append(item);
+        });
+        timeline.replaceChildren(fragment);
+      };
+      const renderEducation = (records, managed) => {
+        if (!Array.isArray(records) || (!records.length && !managed)) return;
+        const grid = document.querySelector("#education .education-grid");
+        if (!grid) return;
+        const fragment = document.createDocumentFragment();
+        records.forEach((record) => {
+          if (!record || typeof record !== "object") return;
+          const card = element("article", `edu-card${record.featured ? " edu-card-featured" : ""}`);
+          const top = element("div", "edu-top");
+          if (record.status) top.append(element("span", `edu-status${record.ongoing ? " edu-status-ongoing" : ""}`, String(record.status)));
+          if (record.level) top.append(element("span", "edu-level", String(record.level)));
+          card.append(top, element("h3", "edu-degree", String(record.degree || "")), element("p", "edu-institution", String(record.institution || "")));
+          const footer = element("div", "edu-footer");
+          if (record.result) footer.append(element("span", "edu-result", String(record.result)));
+          card.append(footer);
+          fragment.append(card);
+        });
+        grid.replaceChildren(fragment);
+      };
+      const renderCards = (selector, values, className, labelKey, secondaryKey, managed) => {
+        if (!Array.isArray(values) || (!values.length && !managed)) return;
+        const grid = document.querySelector(selector);
+        if (!grid) return;
+        const fragment = document.createDocumentFragment();
+        values.forEach((value) => {
+          const record = typeof value === "string" ? { name: value } : value;
+          if (!record || typeof record !== "object") return;
+          const card = element("article", className);
+          const label = record[labelKey] || record.name || record.title || "";
+          card.append(element("h3", "", String(label)));
+          const secondary = record[secondaryKey] || record.level || record.proficiency || record.description || "";
+          if (secondary) card.append(element("p", "", String(secondary)));
+          fragment.append(card);
+        });
+        grid.replaceChildren(fragment);
+      };
+      const renderReferences = (records, managed) => {
+        if (!Array.isArray(records) || (!records.length && !managed)) return;
+        const grid = document.querySelector("#references .references-grid");
+        if (!grid) return;
+        const fragment = document.createDocumentFragment();
+        records.forEach((record) => {
+          if (!record || typeof record !== "object") return;
+          const card = element("article", "reference-card");
+          const header = element("div", "reference-header");
+          const initials = String(record.name || "").split(/\s+/).slice(0, 2).map((part) => part.charAt(0)).join("").toUpperCase();
+          const identity = element("div");
+          identity.append(element("h3", "", String(record.name || "")));
+          if (record.role) identity.append(element("p", "reference-role", String(record.role)));
+          if (record.organization) identity.append(element("p", "reference-org", String(record.organization)));
+          header.append(element("div", "reference-avatar", initials), identity);
+          card.append(header);
+          const contacts = element("ul", "reference-contact");
+          if (record.email) {
+            const row = element("li");
+            row.append(element("span", "ref-label", "Email:"));
+            const link = element("a", "", String(record.email));
+            link.href = "mailto:" + String(record.email);
+            row.append(link); contacts.append(row);
+          }
+          if (record.phone) {
+            const row = element("li");
+            row.append(element("span", "ref-label", "Phone:"));
+            const link = element("a", "", String(record.phone));
+            link.href = "tel:" + String(record.phone).replace(/[^\d+]/g, "");
+            row.append(link); contacts.append(row);
+          }
+          card.append(contacts);
+          fragment.append(card);
+        });
+        grid.replaceChildren(fragment);
+      };
+      const renderCertifications = (records, managed, main) => {
+        if (!managed && (!Array.isArray(records) || !records.length)) return;
+        let section = document.getElementById("certifications");
+        if (!section) {
+          section = element("section", "section section-light");
+          section.id = "certifications";
+          const container = element("div", "container");
+          const header = element("div", "section-header");
+          header.append(element("span", "section-eyebrow", "Professional Development"), element("h2", "section-title", "Certifications"));
+          container.append(header, element("div", "certification-grid"));
+          section.append(container);
+          main.append(section);
+        }
+        const grid = section.querySelector(".certification-grid");
+        const fragment = document.createDocumentFragment();
+        (records || []).forEach((value) => {
+          const record = typeof value === "string" ? { name: value } : value;
+          if (!record || typeof record !== "object") return;
+          const card = element("article", "edu-card");
+          card.append(element("h3", "edu-degree", String(record.name || record.title || "")));
+          if (record.issuer) card.append(element("p", "edu-institution", String(record.issuer)));
+          if (record.date) card.append(element("span", "edu-result", String(record.date)));
+          fragment.append(card);
+        });
+        grid.replaceChildren(fragment);
+      };
+      const applySettings = (settings, managed) => {
+        const profile = settings.profile || {};
+        setText(".hero-name", profile.name);
+        setText(".brand-text", profile.name);
+        setText(".footer-name", profile.name);
+        setText(".hero-title", profile.title);
+        setText(".footer-role", profile.title);
+        setText(".hero-intro", profile.intro);
+        setText(".about-lead", profile.bio);
+        setText(".badge-dot + span", profile.location);
+        const author = document.querySelector('meta[name="author"]');
+        if (author && profile.name) author.content = profile.name;
+        document.querySelectorAll('.footer-contact a[href^="mailto:"], .contact-info a[href^="mailto:"]').forEach((link) => {
+          if (profile.email) { link.href = "mailto:" + profile.email; link.textContent = profile.email; }
+        });
+        document.querySelectorAll('.footer-contact a[href^="tel:"], .phone-stack a[href^="tel:"]').forEach((link, index) => {
+          const number = index === 1 ? profile.alternatePhone : profile.phone;
+          if (number) { link.href = "tel:" + number.replace(/[^\d+]/g, ""); link.textContent = number; }
+        });
+        document.querySelectorAll(".contact-text").forEach((node) => { if (profile.address) node.textContent = profile.address; });
+        const contactForm = document.querySelector(".contact-form");
+        if (contactForm && profile.email) contactForm.action = "mailto:" + profile.email;
+        if (profile.photoUrl) {
+          const photo = document.querySelector(".photo-frame img");
+          if (photo) { photo.src = profile.photoUrl; photo.alt = "Portrait photograph of " + (profile.name || "Mubtasim Fuad"); }
+        }
+        if (profile.photoRemoved) {
+          const photo = document.querySelector(".photo-frame img");
+          if (photo) photo.hidden = true;
+        }
+
+        const cv = settings.cv || {};
+        document.querySelectorAll('a[download*="CV"], a[href*="CV.pdf"]').forEach((link) => {
+          if (cv.downloadUrl) { link.href = cv.downloadUrl; link.removeAttribute("download"); }
+          if (cv.removed || cv.publicDownload === false || settings.website?.publicFeatures?.cvDownload === false) { link.hidden = true; link.setAttribute("aria-hidden", "true"); }
+        });
+        if (settings.website?.publicFeatures?.contactForm === false) {
+          const contactForm = document.querySelector(".contact-form-card");
+          if (contactForm) contactForm.hidden = true;
+        }
+        renderExperience(settings.experience, managed.includes("experience"));
+        renderEducation(settings.education, managed.includes("education"));
+        renderCards("#skills .skills-grid", settings.skills, "skill-card", "name", "level", managed.includes("skills"));
+        renderCards("#languages .language-grid", settings.languages, "language-card", "name", "proficiency", managed.includes("languages"));
+        renderReferences(settings.references, managed.includes("references"));
+        const main = document.getElementById("main-content");
+        renderCertifications(settings.certifications, managed.includes("certifications"), main);
+        const social = profile.social || {};
+        let socialLinks = document.querySelector(".portfolio-social");
+        if (!socialLinks) {
+          socialLinks = element("div", "portfolio-social");
+          const footerBrand = document.querySelector(".footer-brand");
+          if (footerBrand) footerBrand.append(socialLinks);
+        }
+        socialLinks.replaceChildren();
+        Object.entries(social).forEach(([name, url]) => {
+          if (typeof url !== "string" || !/^https?:\/\//i.test(url)) return;
+          const link = element("a", "", name.charAt(0).toUpperCase() + name.slice(1));
+          link.href = url;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer me";
+          socialLinks.append(link);
+        });
+
+        const appearance = settings.appearance || {};
+        if (/^#[0-9a-f]{6}$/i.test(appearance.navy || "")) document.documentElement.style.setProperty("--navy", appearance.navy);
+        if (/^#[0-9a-f]{6}$/i.test(appearance.gold || "")) document.documentElement.style.setProperty("--gold", appearance.gold);
+        if (typeof appearance.sectionSpacing === "string" && /^\d+(\.\d+)?(rem|px)$/.test(appearance.sectionSpacing)) {
+          document.documentElement.style.setProperty("--section-spacing", appearance.sectionSpacing);
+          document.querySelectorAll(".section").forEach((section) => { section.style.paddingBlock = appearance.sectionSpacing; });
+        }
+        if (typeof appearance.fontBody === "string" && /^[A-Za-z0-9 ,'-]{1,80}$/.test(appearance.fontBody)) {
+          document.documentElement.style.setProperty("--font-body", '"' + appearance.fontBody + '", sans-serif');
+        }
+        if (typeof appearance.fontHeading === "string" && /^[A-Za-z0-9 ,'-]{1,80}$/.test(appearance.fontHeading)) {
+          document.documentElement.style.setProperty("--font-heading", '"' + appearance.fontHeading + '", Georgia, serif');
+        }
+        if (appearance.background && /^#[0-9a-f]{6}$/i.test(appearance.background)) document.body.style.backgroundColor = appearance.background;
+        if (appearance.theme) document.body.dataset.theme = appearance.theme;
+        if (appearance.layout) document.body.dataset.layout = appearance.layout;
+        if (appearance.animations === false) {
+          const motionStyle = document.createElement("style");
+          motionStyle.textContent = "body[data-animations='off'] *,body[data-animations='off'] *::before,body[data-animations='off'] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}";
+          document.head.append(motionStyle);
+          document.body.dataset.animations = "off";
+        }
+
+        const seo = settings.seo || {};
+        const websiteName = settings.website?.name;
+        const ogSiteName = document.querySelector('meta[property="og:site_name"]');
+        if (ogSiteName && websiteName) ogSiteName.content = websiteName;
+        if (seo.title) document.title = seo.title;
+        const description = document.querySelector('meta[name="description"]');
+        if (description && seo.description) description.content = seo.description;
+        const ogTitle = document.querySelector('meta[property="og:title"]');
+        if (ogTitle && seo.title) ogTitle.content = seo.title;
+        const ogDescription = document.querySelector('meta[property="og:description"]');
+        if (ogDescription && seo.description) ogDescription.content = seo.description;
+        const ogImage = document.querySelector('meta[property="og:image"]');
+        if (ogImage && (seo.socialImage || profile.photoUrl)) ogImage.content = seo.socialImage || profile.photoUrl;
+        if (seo.canonicalUrl) {
+          let canonical = document.querySelector('link[rel="canonical"]');
+          if (!canonical) { canonical = document.createElement("link"); canonical.rel = "canonical"; document.head.append(canonical); }
+          canonical.href = seo.canonicalUrl;
+        }
+        const robots = document.querySelector('meta[name="robots"]');
+        if (robots && seo.robots) robots.content = seo.robots;
+
+        const sectionConfig = settings.sections || {};
+        const sectionItems = Array.isArray(sectionConfig.items) ? sectionConfig.items : [];
+        sectionItems.slice().sort((a, b) => Number(a.order || 0) - Number(b.order || 0)).forEach((item) => {
+          if (!item || typeof item.id !== "string" || !/^[a-z][a-z0-9-]{0,40}$/.test(item.id)) return;
+          let section = document.getElementById(item.id);
+          if (!section && item.title) {
+            section = element("section", "section section-light");
+            section.id = item.id;
+            const container = element("div", "container");
+            const header = element("div", "section-header");
+            header.append(element("h2", "section-title", String(item.title)));
+            container.append(header, element("p", "", String(item.content || "")));
+            section.append(container);
+            main.append(section);
+          }
+          if (section) {
+            section.hidden = item.enabled === false;
+            main.append(section);
+          }
+          const navLink = document.querySelector(`.primary-nav a[href="#${item.id}"]`);
+          if (navLink) {
+            navLink.parentElement.hidden = item.enabled === false;
+            if (item.label) navLink.textContent = item.label;
+          } else if (item.title && item.enabled !== false) {
+            const list = document.querySelector(".primary-nav .nav-list");
+            const entry = element("li");
+            const anchor = element("a", "nav-link", String(item.label || item.title));
+            anchor.href = "#" + item.id;
+            entry.append(anchor);
+            list.insertBefore(entry, list.querySelector(".nav-cta-item"));
+          }
+          const footerLink = document.querySelector(`.footer-navigation a[href="#${item.id}"]`);
+          if (footerLink) {
+            footerLink.parentElement.hidden = item.enabled === false;
+            if (item.label) footerLink.textContent = item.label;
+          } else if (item.title && item.enabled !== false) {
+            const list = document.querySelector(".footer-navigation .footer-links");
+            if (list) {
+              const entry = element("li");
+              const anchor = element("a", "", String(item.label || item.title));
+              anchor.href = "#" + item.id;
+              entry.append(anchor);
+              list.append(entry);
+            }
+          }
+        });
+        const footerText = document.querySelector(".footer-intro");
+        if (footerText && sectionConfig.footer) footerText.textContent = sectionConfig.footer;
+
+        if (seo.structuredDataEnabled !== false) {
+          let structuredData = {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": profile.name || "Mubtasim Fuad",
+            "jobTitle": profile.title || "",
+            "description": profile.bio || "",
+            "email": profile.email ? "mailto:" + profile.email : undefined,
+            "image": profile.photoUrl || undefined,
+            "sameAs": Object.values(social).filter((url) => typeof url === "string" && /^https?:\/\//i.test(url))
+          };
+          if (seo.structuredData && Object.keys(seo.structuredData).length) structuredData = seo.structuredData;
+          let dataScript = document.getElementById("portfolio-structured-data");
+          if (!dataScript) { dataScript = document.createElement("script"); dataScript.id = "portfolio-structured-data"; dataScript.type = "application/ld+json"; document.head.append(dataScript); }
+          dataScript.textContent = JSON.stringify(structuredData);
+        }
+
+        if (settings.website && settings.website.maintenanceMode) {
+          const notice = element("section", "section section-light");
+          const container = element("div", "container");
+          container.append(element("h1", "section-title", "Temporarily unavailable"), element("p", "", "This portfolio is temporarily offline for maintenance. Please check back soon."));
+          notice.append(container);
+          main.replaceChildren(notice);
+          const footer = document.querySelector(".site-footer");
+          if (footer) footer.hidden = true;
+        }
+      };
+
+      fetch("/api/public-settings", { headers: { Accept: "application/json" } })
+        .then((response) => { if (!response.ok) throw new Error("Portfolio settings unavailable."); return response.json(); })
+        .then((result) => applySettings(result.settings, result.managed || []))
+        .catch((error) => { console.error("Portfolio settings could not be loaded:", error); });
+
+      fetch("/api/admin/session", { credentials: "same-origin", headers: { Accept: "application/json" } })
+        .then((response) => response.ok ? response.json() : null)
+        .then((result) => {
+          if (!result?.authenticated) return;
+          const ownerSettings = document.getElementById("owner-settings-item");
+          if (ownerSettings) ownerSettings.hidden = false;
+        })
+        .catch(() => {});
+    })();
+  </script>
+  <script>
+    (() => {
+      "use strict";
+
+      const audio = document.getElementById("voice-intro-audio");
+      if (!audio) return;
+      const playButton = document.getElementById("voice-intro-play");
+      const playIcon = document.getElementById("voice-intro-play-icon");
+      const seek = document.getElementById("voice-intro-seek");
+      const volume = document.getElementById("voice-intro-volume");
+      const currentTime = document.getElementById("voice-intro-current");
+      const duration = document.getElementById("voice-intro-duration");
+      const status = document.getElementById("voice-intro-status");
+      const waveformBase = document.getElementById("voice-intro-wave-base");
+      const waveformProgress = document.getElementById("voice-intro-wave-progress");
+      const waveformClip = document.getElementById("voice-intro-wave-clip");
+      const waveformHeights = [8, 14, 20, 12, 26, 34, 18, 12, 24, 31, 16, 9, 22, 35, 25, 14, 30, 18, 10, 25, 34, 16, 11, 28, 20, 32, 13, 24, 17, 9, 22, 31, 14, 26, 18, 10, 23, 34, 16, 27, 12, 20, 30, 14, 24, 9, 18, 32, 13, 26, 17, 22, 11, 29, 16, 24, 12, 20, 31, 14, 25, 10, 19, 28, 15];
+
+      const formatTime = (seconds) => {
+        if (!Number.isFinite(seconds) || seconds < 0) return "0:00";
+        const total = Math.floor(seconds);
+        return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, "0")}`;
+      };
+
+      const createWaveform = () => {
+        const lines = waveformHeights.map((height, index) => {
+          const x = 2 + index * 4;
+          const halfHeight = height / 2;
+          return `<line x1="${x}" y1="${20 - halfHeight}" x2="${x}" y2="${20 + halfHeight}"></line>`;
+        }).join("");
+        waveformBase.innerHTML = lines;
+        waveformProgress.innerHTML = lines;
+      };
+
+      const updatePlayback = () => {
+        const progress = audio.duration ? (audio.currentTime / audio.duration) * 100 : 0;
+        seek.value = String(progress);
+        currentTime.textContent = formatTime(audio.currentTime);
+        waveformClip.setAttribute("width", String((progress / 100) * 260));
+      };
+
+      const setPlayingState = (playing) => {
+        playButton.setAttribute("aria-label", playing ? "Pause introduction" : "Play introduction");
+        playIcon.innerHTML = playing
+          ? '<path d="M7 5h4v14H7zM14 5h4v14h-4z"></path>'
+          : '<path d="M8 5v14l11-7z"></path>';
+      };
+
+      createWaveform();
+      audio.volume = Number(volume.value);
+
+      fetch("/api/voice-introduction", { headers: { Accept: "application/json" } })
+        .then((response) => {
+          if (!response.ok) throw new Error("The introduction could not be loaded.");
+          return response.json();
+        })
+        .then((voice) => {
+          if (!voice.audioUrl) {
+            return;
+          }
+          audio.src = voice.audioUrl;
+          audio.load();
+          playButton.disabled = false;
+          seek.disabled = false;
+          status.textContent = "";
+        })
+        .catch(() => {
+          status.textContent = "";
+        });
+
+      playButton.addEventListener("click", async () => {
+        if (audio.paused) {
+          try {
+            await audio.play();
+          } catch {
+            status.textContent = "Playback could not start. Please try again.";
+          }
+        } else {
+          audio.pause();
+        }
+      });
+
+      audio.addEventListener("play", () => setPlayingState(true));
+      audio.addEventListener("pause", () => setPlayingState(false));
+      audio.addEventListener("ended", () => {
+        setPlayingState(false);
+        audio.currentTime = 0;
+      });
+      audio.addEventListener("loadedmetadata", () => {
+        duration.textContent = formatTime(audio.duration);
+        updatePlayback();
+        playButton.disabled = false;
+        seek.disabled = false;
+        status.textContent = "";
+      });
+      audio.addEventListener("timeupdate", updatePlayback);
+      audio.addEventListener("error", () => {
+        status.textContent = "The audio file could not be played. Please try again later.";
+        playButton.disabled = true;
+        seek.disabled = true;
+      });
+      seek.addEventListener("input", () => {
+        if (Number.isFinite(audio.duration)) {
+          audio.currentTime = (Number(seek.value) / 100) * audio.duration;
+        }
+      });
+      volume.addEventListener("input", () => {
+        audio.volume = Number(volume.value);
+      });
+    })();
+  </script>
+  <script>
+    (() => {
+      "use strict";
+
+      const card = document.getElementById("voice-recorder");
+      if (!card) return;
+      const statusText = document.getElementById("recorder-status-text");
+      const timer = document.getElementById("recorder-timer");
+      const errorMessage = document.getElementById("recorder-error");
+      const audio = document.getElementById("recorder-audio");
+      const buttons = {
+        start: document.getElementById("record-start"),
+        pause: document.getElementById("record-pause"),
+        resume: document.getElementById("record-resume"),
+        stop: document.getElementById("record-stop"),
+        play: document.getElementById("play-recording"),
+        pausePlayback: document.getElementById("pause-playback"),
+        remove: document.getElementById("delete-recording"),
+        download: document.getElementById("download-recording")
+      };
+
+      let mediaRecorder = null;
+      let microphoneStream = null;
+      let audioChunks = [];
+      let recordingBlob = null;
+      let recordingUrl = null;
+      let recordingStartedAt = 0;
+      let elapsedBeforeResume = 0;
+      let timerInterval = null;
+      let selectedMimeType = "";
+
+      const setVisible = (element, visible) => {
+        element.hidden = !visible;
+      };
+
+      const setState = (state, label) => {
+        card.dataset.state = state;
+        statusText.textContent = label;
+      };
+
+      const formatTime = (milliseconds) => {
+        const totalSeconds = Math.floor(milliseconds / 1000);
+        const minutes = Math.floor(totalSeconds / 60).toString().padStart(2, "0");
+        const seconds = (totalSeconds % 60).toString().padStart(2, "0");
+        return `${minutes}:${seconds}`;
+      };
+
+      const stopTimer = () => {
+        if (timerInterval !== null) {
+          window.clearInterval(timerInterval);
+          timerInterval = null;
+        }
+      };
+
+      const updateTimer = () => {
+        timer.textContent = formatTime(elapsedBeforeResume + (Date.now() - recordingStartedAt));
+      };
+
+      const releaseMicrophone = () => {
+        if (microphoneStream) {
+          microphoneStream.getTracks().forEach((track) => track.stop());
+          microphoneStream = null;
+        }
+      };
+
+      const showError = (message) => {
+        errorMessage.textContent = message;
+        setVisible(errorMessage, true);
+        setState("error", "Unable to record");
+      };
+
+      const clearRecording = () => {
+        audio.pause();
+        audio.removeAttribute("src");
+        audio.load();
+        if (recordingUrl) {
+          URL.revokeObjectURL(recordingUrl);
+          recordingUrl = null;
+        }
+        recordingBlob = null;
+        audioChunks = [];
+        elapsedBeforeResume = 0;
+        timer.textContent = "00:00";
+        setVisible(audio, false);
+        setVisible(buttons.play, false);
+        setVisible(buttons.pausePlayback, false);
+        setVisible(buttons.remove, false);
+        setVisible(buttons.download, false);
+      };
+
+      const showCompletedRecording = () => {
+        stopTimer();
+        releaseMicrophone();
+        if (!recordingBlob || recordingBlob.size === 0) {
+          showError("No audio was captured. Please check your microphone and try again.");
+          setVisible(buttons.start, true);
+          setVisible(buttons.pause, false);
+          setVisible(buttons.stop, false);
+          return;
+        }
+        recordingUrl = URL.createObjectURL(recordingBlob);
+        audio.src = recordingUrl;
+        setVisible(audio, true);
+        setVisible(buttons.start, false);
+        setVisible(buttons.pause, false);
+        setVisible(buttons.resume, false);
+        setVisible(buttons.stop, false);
+        setVisible(buttons.play, true);
+        setVisible(buttons.pausePlayback, false);
+        setVisible(buttons.remove, true);
+        setVisible(buttons.download, true);
+        setState("completed", "Recording ready");
+      };
+
+      const startRecording = async () => {
+        if (mediaRecorder && mediaRecorder.state !== "inactive") return;
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === "undefined") {
+          showError("Audio recording is not supported in this browser. Try a current version of Chrome, Edge, Firefox, or Safari. Microphone access also requires HTTPS or localhost.");
+          return;
+        }
+
+        clearRecording();
+        setVisible(errorMessage, false);
+        setVisible(buttons.start, false);
+        setVisible(buttons.pause, false);
+        setVisible(buttons.resume, false);
+        setVisible(buttons.stop, false);
+        setState("requesting", "Waiting for microphone permission");
+
+        try {
+          microphoneStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+          const preferredTypes = [
+            "audio/webm;codecs=opus",
+            "audio/ogg;codecs=opus",
+            "audio/mp4"
+          ];
+          selectedMimeType = preferredTypes.find((type) =>
+            typeof MediaRecorder.isTypeSupported !== "function" || MediaRecorder.isTypeSupported(type)
+          ) || "";
+
+          mediaRecorder = selectedMimeType
+            ? new MediaRecorder(microphoneStream, { mimeType: selectedMimeType })
+            : new MediaRecorder(microphoneStream);
+          audioChunks = [];
+          elapsedBeforeResume = 0;
+          mediaRecorder.addEventListener("dataavailable", (event) => {
+            if (event.data && event.data.size > 0) audioChunks.push(event.data);
+          });
+          mediaRecorder.addEventListener("stop", () => {
+            recordingBlob = new Blob(audioChunks, {
+              type: mediaRecorder.mimeType || selectedMimeType || "application/octet-stream"
+            });
+            showCompletedRecording();
+          }, { once: true });
+          mediaRecorder.addEventListener("error", () => {
+            stopTimer();
+            releaseMicrophone();
+            showError("Something went wrong while recording. Please try again.");
+            setVisible(buttons.start, true);
+            setVisible(buttons.pause, false);
+            setVisible(buttons.resume, false);
+            setVisible(buttons.stop, false);
+          }, { once: true });
+
+          mediaRecorder.start();
+          recordingStartedAt = Date.now();
+          timerInterval = window.setInterval(updateTimer, 250);
+          setState("recording", "Recording");
+          setVisible(buttons.pause, true);
+          setVisible(buttons.stop, true);
+        } catch (error) {
+          releaseMicrophone();
+          setVisible(buttons.start, true);
+          setVisible(buttons.pause, false);
+          setVisible(buttons.resume, false);
+          setVisible(buttons.stop, false);
+          if (error && (error.name === "NotAllowedError" || error.name === "PermissionDeniedError")) {
+            showError("Microphone access was denied. Allow microphone access in your browser settings, then try again.");
+          } else if (error && error.name === "NotFoundError") {
+            showError("No microphone was found. Connect a microphone and try again.");
+          } else {
+            showError("The microphone could not be started. Please check your device and try again.");
+          }
+        }
+      };
+
+      buttons.start.addEventListener("click", startRecording);
+
+      buttons.pause.addEventListener("click", () => {
+        if (!mediaRecorder || mediaRecorder.state !== "recording") return;
+        mediaRecorder.pause();
+        elapsedBeforeResume += Date.now() - recordingStartedAt;
+        stopTimer();
+        timer.textContent = formatTime(elapsedBeforeResume);
+        setState("paused", "Recording paused");
+        setVisible(buttons.pause, false);
+        setVisible(buttons.resume, true);
+      });
+
+      buttons.resume.addEventListener("click", () => {
+        if (!mediaRecorder || mediaRecorder.state !== "paused") return;
+        mediaRecorder.resume();
+        recordingStartedAt = Date.now();
+        timerInterval = window.setInterval(updateTimer, 250);
+        setState("recording", "Recording");
+        setVisible(buttons.pause, true);
+        setVisible(buttons.resume, false);
+      });
+
+      buttons.stop.addEventListener("click", () => {
+        if (!mediaRecorder || mediaRecorder.state === "inactive") return;
+        if (mediaRecorder.state === "recording") {
+          elapsedBeforeResume += Date.now() - recordingStartedAt;
+        }
+        stopTimer();
+        timer.textContent = formatTime(elapsedBeforeResume);
+        mediaRecorder.stop();
+        setState("processing", "Preparing your recording");
+        setVisible(buttons.pause, false);
+        setVisible(buttons.resume, false);
+        setVisible(buttons.stop, false);
+      });
+
+      buttons.play.addEventListener("click", async () => {
+        try {
+          await audio.play();
+        } catch (error) {
+          showError("Playback could not start. Please use the audio player's controls or try again.");
+        }
+      });
+
+      buttons.pausePlayback.addEventListener("click", () => audio.pause());
+
+      audio.addEventListener("play", () => {
+        setVisible(buttons.play, false);
+        setVisible(buttons.pausePlayback, true);
+        setState("completed", "Playing your recording");
+      });
+
+      audio.addEventListener("pause", () => {
+        if (recordingBlob) {
+          setVisible(buttons.play, true);
+          setVisible(buttons.pausePlayback, false);
+          setState("completed", "Playback paused");
+        }
+      });
+
+      audio.addEventListener("ended", () => {
+        setVisible(buttons.play, true);
+        setVisible(buttons.pausePlayback, false);
+        setState("completed", "Recording ready");
+      });
+
+      buttons.remove.addEventListener("click", () => {
+        clearRecording();
+        setVisible(errorMessage, false);
+        setVisible(buttons.start, true);
+        setVisible(buttons.pause, false);
+        setVisible(buttons.resume, false);
+        setVisible(buttons.stop, false);
+        setState("idle", "Ready to record");
+      });
+
+      buttons.download.addEventListener("click", () => {
+        if (!recordingBlob) return;
+        const extension = recordingBlob.type.includes("ogg") ? "ogg"
+          : recordingBlob.type.includes("mp4") ? "m4a"
+            : recordingBlob.type.includes("webm") ? "webm" : "audio";
+        const downloadUrl = URL.createObjectURL(recordingBlob);
+        const link = document.createElement("a");
+        link.href = downloadUrl;
+        link.download = `mubtasim-fuad-voice-note.${extension}`;
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        window.setTimeout(() => URL.revokeObjectURL(downloadUrl), 1000);
+      });
+
+      window.addEventListener("beforeunload", () => {
+        stopTimer();
+        releaseMicrophone();
+        if (recordingUrl) URL.revokeObjectURL(recordingUrl);
+      });
+    })();
+  </script>
+</body>
+</html>
