@@ -2927,8 +2927,8 @@ body[data-layout="wide"] { --container-max: 1360px; }
 
         const cv = settings.cv || {};
         document.querySelectorAll('a[download*="CV"], a[href*="CV.pdf"]').forEach((link) => {
-          if (cv.downloadUrl) { link.href = cv.downloadUrl; link.removeAttribute("download"); }
-          if (cv.removed || cv.publicDownload === false || settings.website?.publicFeatures?.cvDownload === false) { link.hidden = true; link.setAttribute("aria-hidden", "true"); }
+          if (cv.downloadUrl) { link.href = cv.downloadUrl; link.setAttribute("download", ""); }
+          if (cv.publicDownload === false || settings.website?.publicFeatures?.cvDownload === false) { link.hidden = true; link.setAttribute("aria-hidden", "true"); }
         });
         if (settings.website?.publicFeatures?.contactForm === false) {
           const contactForm = document.querySelector(".contact-form-card");
